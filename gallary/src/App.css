@@ -1,0 +1,71 @@
+/* Global Styling */
+body {
+  margin: 0;
+  background: #222;
+  display: flex;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Container Styling */
+.gallery-container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Responsive Gallery Grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Auto responsive */
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Individual Image Card */
+.gallery-item {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+}
+
+/* Image Styling */
+.gallery-item img {
+  width: 100%;
+  height: 200px;          /* Fixed ratio */
+  object-fit: cover;      /* Prevent stretching */
+  border-radius: 10px;
+}
+
+/* Caption */
+.gallery-item p {
+  margin-top: 8px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* 🌐 Mobile View Optimisation */
+@media (max-width: 600px) {
+  .gallery-item img {
+    height: 150px; /* Reduce height for mobiles */
+  }
+
+  .gallery-item p {
+    font-size: 14px;
+  }
+
+  .gallery-container {
+    padding: 10px;
+  }
+}
+
+
+
